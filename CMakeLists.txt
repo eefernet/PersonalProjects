@@ -3,6 +3,5 @@ project(PersonalProjects)
 
 set(CMAKE_CXX_STANDARD 17)
 
-add_executable(PersonalProjects main.cpp
-        main.cpp
+add_executable(PersonalProjects
         AutoUpdater.c)
